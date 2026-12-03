@@ -1,0 +1,33 @@
+nama_file,sayur,kelas,label,pred_utama,score_utuh_utama,pred_pembanding,score_utuh_pembanding
+kentang-tidak-utuh-12,kentang,kentang tidak utuh,0,0,0.017679,0,0.0
+kentang-tidak-utuh-15,kentang,kentang tidak utuh,0,0,0.0,0,0.0
+kentang-tidak-utuh-5,kentang,kentang tidak utuh,0,0,0.019254,0,0.0
+kentang-tidak-utuh-7,kentang,kentang tidak utuh,0,0,0.418934,0,0.196625
+kentang-utuh-11,kentang,kentang utuh,1,1,1.0,1,1.0
+kentang-utuh-14,kentang,kentang utuh,1,1,1.0,1,1.0
+kentang-utuh-2,kentang,kentang utuh,1,1,0.790468,1,1.0
+kentang-utuh-9,kentang,kentang utuh,1,1,0.685572,1,1.0
+timun-tidak-utuh-14,timun,timun tidak utuh,0,0,0.15538,0,0.0
+timun-tidak-utuh-4,timun,timun tidak utuh,0,0,0.019738,1,0.747649
+timun-tidak-utuh-6,timun,timun tidak utuh,0,0,0.190596,0,0.0
+timun-tidak-utuh-9,timun,timun tidak utuh,0,0,0.038771,0,0.096141
+timun-utuh-13,timun,timun utuh,1,0,0.313199,1,0.958297
+timun-utuh-15,timun,timun utuh,1,1,0.652516,1,0.916279
+timun-utuh-3,timun,timun utuh,1,0,0.401816,0,0.160998
+timun-utuh-9,timun,timun utuh,1,1,1.0,1,1.0
+tomat-tidak-utuh-10,tomat,tomat tidak utuh,0,0,0.349588,0,0.402993
+tomat-tidak-utuh-12,tomat,tomat tidak utuh,0,0,0.44077,0,0.496224
+tomat-tidak-utuh-6,tomat,tomat tidak utuh,0,0,0.177413,0,0.370635
+tomat-tidak-utuh-7,tomat,tomat tidak utuh,0,0,0.243999,0,0.418651
+tomat-utuh-12,tomat,tomat utuh,1,1,0.801331,1,0.589652
+tomat-utuh-14,tomat,tomat utuh,1,1,0.941764,1,0.730822
+tomat-utuh-4,tomat,tomat utuh,1,1,0.775858,1,0.600506
+tomat-utuh-9,tomat,tomat utuh,1,1,0.901966,1,1.0
+wortel-tidak-utuh-10,wortel,wortel tidak utuh,0,0,0.462598,0,0.11158
+wortel-tidak-utuh-13,wortel,wortel tidak utuh,0,0,0.057856,0,0.151138
+wortel-tidak-utuh-7,wortel,wortel tidak utuh,0,0,0.177934,0,0.113716
+wortel-tidak-utuh-9,wortel,wortel tidak utuh,0,0,0.394262,0,0.379075
+wortel-utuh-1,wortel,wortel utuh,1,0,0.331382,1,0.577815
+wortel-utuh-15,wortel,wortel utuh,1,1,1.0,1,0.808682
+wortel-utuh-3,wortel,wortel utuh,1,0,0.452526,1,0.650424
+wortel-utuh-7,wortel,wortel utuh,1,1,0.687531,1,0.702421
