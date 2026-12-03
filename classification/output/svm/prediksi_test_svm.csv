@@ -1,0 +1,33 @@
+nama_file,sayur,kelas,label,pred_utama_linear,score_utama_linear,pred_utama_rbf,score_utama_rbf,pred_pembanding_linear,score_pembanding_linear,pred_pembanding_rbf,score_pembanding_rbf
+kentang-tidak-utuh-12,kentang,kentang tidak utuh,0,0,-3.022175,0,-2.351668,0,-4.253884,0,-2.426703
+kentang-tidak-utuh-15,kentang,kentang tidak utuh,0,0,-2.943451,0,-1.986827,0,-2.946357,0,-1.353309
+kentang-tidak-utuh-5,kentang,kentang tidak utuh,0,0,-3.17497,0,-1.867124,0,-4.281971,0,-2.290985
+kentang-tidak-utuh-7,kentang,kentang tidak utuh,0,0,-1.87556,0,-1.85278,0,-2.343205,0,-1.432439
+kentang-utuh-11,kentang,kentang utuh,1,1,2.703743,1,2.462568,1,3.199071,1,1.596727
+kentang-utuh-14,kentang,kentang utuh,1,1,4.208119,1,3.419387,1,3.688213,1,1.843798
+kentang-utuh-2,kentang,kentang utuh,1,1,0.822747,1,0.500959,1,1.434546,1,0.858629
+kentang-utuh-9,kentang,kentang utuh,1,0,-0.595344,0,-0.367908,1,1.192914,1,0.744474
+timun-tidak-utuh-14,timun,timun tidak utuh,0,1,0.082797,0,-0.214481,0,-0.425672,0,-0.53663
+timun-tidak-utuh-4,timun,timun tidak utuh,0,0,-1.018723,0,-1.18555,0,-0.23179,0,-0.251899
+timun-tidak-utuh-6,timun,timun tidak utuh,0,0,-0.758062,0,-0.194467,1,1.222318,1,0.113302
+timun-tidak-utuh-9,timun,timun tidak utuh,0,0,-1.700341,0,-0.848487,1,0.19268,0,-0.460662
+timun-utuh-13,timun,timun utuh,1,1,1.966003,1,0.792704,1,0.948455,1,0.412483
+timun-utuh-15,timun,timun utuh,1,1,0.0257,0,-0.109791,1,1.169276,1,0.456261
+timun-utuh-3,timun,timun utuh,1,1,0.045418,0,-0.227356,1,0.393899,1,0.181282
+timun-utuh-9,timun,timun utuh,1,1,4.625301,1,3.264045,1,5.601694,1,2.660786
+tomat-tidak-utuh-10,tomat,tomat tidak utuh,0,1,0.512134,1,0.721914,0,-0.451317,1,0.193215
+tomat-tidak-utuh-12,tomat,tomat tidak utuh,0,1,0.241087,1,0.800105,1,0.808882,0,-0.006813
+tomat-tidak-utuh-6,tomat,tomat tidak utuh,0,0,-2.544798,0,-1.71617,0,-1.080127,0,-0.664439
+tomat-tidak-utuh-7,tomat,tomat tidak utuh,0,0,-1.70536,0,-1.063949,0,-0.157333,0,-0.126911
+tomat-utuh-12,tomat,tomat utuh,1,1,0.994378,1,1.633753,1,3.039976,1,1.657617
+tomat-utuh-14,tomat,tomat utuh,1,1,4.073853,1,3.17637,1,0.768612,1,0.400197
+tomat-utuh-4,tomat,tomat utuh,1,1,1.454964,1,1.668621,1,2.978174,1,1.11665
+tomat-utuh-9,tomat,tomat utuh,1,1,6.013103,1,2.27648,1,0.999929,1,0.706372
+wortel-tidak-utuh-10,wortel,wortel tidak utuh,0,1,0.517045,1,0.947426,1,1.265672,1,0.782098
+wortel-tidak-utuh-13,wortel,wortel tidak utuh,0,0,-2.578303,0,-0.973964,0,-0.974284,0,-0.535059
+wortel-tidak-utuh-7,wortel,wortel tidak utuh,0,0,-3.534865,0,-2.179041,0,-3.012872,0,-1.806666
+wortel-tidak-utuh-9,wortel,wortel tidak utuh,0,0,-1.544178,0,-1.315161,0,-1.895316,0,-0.844615
+wortel-utuh-1,wortel,wortel utuh,1,1,0.018219,1,0.68494,1,2.673718,1,2.14194
+wortel-utuh-15,wortel,wortel utuh,1,1,1.43725,1,1.833084,1,2.832168,1,1.571715
+wortel-utuh-3,wortel,wortel utuh,1,1,0.636314,1,1.336584,1,5.321945,1,3.375321
+wortel-utuh-7,wortel,wortel utuh,1,1,1.430182,1,1.20021,1,2.607346,1,1.873624

@@ -1,0 +1,17 @@
+model,sayur,jumlah_uji,benar,salah,accuracy,precision,recall,f1
+utama_linear,kentang,8,7,1,0.875,1.0,0.75,0.8571428571428571
+utama_linear,timun,8,7,1,0.875,0.8,1.0,0.8888888888888888
+utama_linear,tomat,8,6,2,0.75,0.6666666666666666,1.0,0.8
+utama_linear,wortel,8,7,1,0.875,0.8,1.0,0.8888888888888888
+utama_rbf,kentang,8,7,1,0.875,1.0,0.75,0.8571428571428571
+utama_rbf,timun,8,6,2,0.75,1.0,0.5,0.6666666666666666
+utama_rbf,tomat,8,6,2,0.75,0.6666666666666666,1.0,0.8
+utama_rbf,wortel,8,7,1,0.875,0.8,1.0,0.8888888888888888
+pembanding_linear,kentang,8,8,0,1.0,1.0,1.0,1.0
+pembanding_linear,timun,8,6,2,0.75,0.6666666666666666,1.0,0.8
+pembanding_linear,tomat,8,7,1,0.875,0.8,1.0,0.8888888888888888
+pembanding_linear,wortel,8,7,1,0.875,0.8,1.0,0.8888888888888888
+pembanding_rbf,kentang,8,8,0,1.0,1.0,1.0,1.0
+pembanding_rbf,timun,8,7,1,0.875,0.8,1.0,0.8888888888888888
+pembanding_rbf,tomat,8,7,1,0.875,0.8,1.0,0.8888888888888888
+pembanding_rbf,wortel,8,7,1,0.875,0.8,1.0,0.8888888888888888
