@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deteksi Keutuhan Sayuran — Kelompok 8 PCVK</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Deteksi Keutuhan Sayuran</h1>
+      <p>(Utuh / Tidak Utuh)</p>
+    </header>
+
+    <div class="card">
+      <form method="POST" action="/" enctype="multipart/form-data">
+        <label class="field-label">Unggah Citra Sayur Baru</label>
+        <label class="upload-box" id="dropZone" for="gambarInput">
+          <div><strong>Klik untuk memilih file</strong> atau seret gambar ke sini</div>
+          <div class="hint">Format: JPG, JPEG, PNG (disarankan latar belakang putih/netral polos)</div>
+          <div class="upload-name" id="fileNameLabel">Belum ada file dipilih</div>
+          <input type="file" id="gambarInput" name="gambar" accept="image/*" />
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">Prediksi Keutuhan</button>
+        </div>
+      </form>
+    </div>
+
+    {% if error_msg %}
+    <div class="alert-error">{{ error_msg }}</div>
+    {% endif %}
+
+    {% if hasil %}
+    <div class="result-banner {% if hasil.ringkasan.pred == 1 %}result-utuh{% else %}result-rusak{% endif %}">
+      <div>
+        <div class="result-subtitle">Hasil Mayoritas ({{ hasil.ringkasan.jumlah_setuju }} dari {{ hasil.ringkasan.total_model }} model)</div>
+        <div class="badge-label">{{ hasil.ringkasan.label | upper }}</div>
+      </div>
+      <div class="meta-pills">
+        <span class="pill">File: <strong>{{ nama_sumber }}</strong></span>
+        <span class="pill">Threshold Otsu (S): <strong>{{ "%.0f"|format(hasil.thresh_otsu) }}</strong></span>
+        <span class="pill">Ukuran Crop ROI: <strong>{{ hasil.ukuran_crop }}</strong></span>
+        <span class="pill">Area Objek: <strong>{{ hasil.fitur_utama.area }} px</strong></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="section-title">Visualisasi Tahapan Praproses &amp; Segmentasi ROI</h2>
+      <div class="pipeline-grid">
+        <div class="stage-box">
+          <img src="{{ hasil.visual.asli }}" alt="Citra Asli 350x350" />
+          <span>1. Citra Resize (350×350)</span>
+        </div>
+        <div class="stage-box">
+          <img src="{{ hasil.visual.otsu }}" alt="Otsu Kanal S" />
+          <span>2. Otsu Kanal S</span>
+        </div>
+        <div class="stage-box">
+          <img src="{{ hasil.visual.mask }}" alt="Mask ROI Final" />
+          <span>3. Mask ROI (Morfologi + Fill)</span>
+        </div>
+        <div class="stage-box">
+          <img src="{{ hasil.visual.rgb_crop }}" alt="RGB ROI Crop" />
+          <span>4. RGB ROI (Crop)</span>
+        </div>
+        <div class="stage-box">
+          <img src="{{ hasil.visual.gray_crop }}" alt="Grayscale ROI Crop" />
+          <span>5. Grayscale ROI (Crop)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="section-title">Hasil Prediksi Seluruh Model Terlatih (SVM &amp; F-KNN)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Fitur</th>
+            <th>Kategori</th>
+            <th>Prediksi</th>
+            <th>Skor / Keyakinan</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for item in hasil.semua_prediksi %}
+          <tr>
+            <td>{{ item.model }}</td>
+            <td>{{ item.set_fitur }}</td>
+            <td>{{ item.grup }}</td>
+            <td>
+              <span class="tag {% if item.pred == 1 %}tag-utuh{% else %}tag-rusak{% endif %}">
+                {{ item.label }}
+              </span>
+            </td>
+            <td>{{ item.info_skor }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <details>
+        <summary>Lihat Detail Nilai Fitur yang Diekstrak (17 Fitur Utama &amp; 12 Fitur Pembanding)</summary>
+        <div class="feat-grid">
+          <div>
+            <h4>Fitur Utama (HSI + LBP + Area)</h4>
+            <table>
+              <thead><tr><th>Fitur</th><th>Nilai</th></tr></thead>
+              <tbody>
+                {% for k, v in hasil.fitur_utama.items() %}
+                <tr><td><code>{{ k }}</code></td><td>{{ "%.6f"|format(v) if k != 'area' else v }}</td></tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h4>Fitur Pembanding (GLCM + CIE L*a*b*)</h4>
+            <table>
+              <thead><tr><th>Fitur</th><th>Nilai</th></tr></thead>
+              <tbody>
+                {% for k, v in hasil.fitur_pembanding.items() %}
+                <tr><td><code>{{ k }}</code></td><td>{{ "%.6f"|format(v) }}</td></tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+    {% endif %}
+  </div>
+
+  <script>
+    const input = document.getElementById("gambarInput");
+    const label = document.getElementById("fileNameLabel");
+    const dropZone = document.getElementById("dropZone");
+
+    input.addEventListener("change", () => {
+      label.textContent = input.files.length ? input.files[0].name : "Belum ada file dipilih";
+    });
+
+    dropZone.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      dropZone.classList.add("dragover");
+    });
+    dropZone.addEventListener("dragleave", () => dropZone.classList.remove("dragover"));
+    dropZone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dropZone.classList.remove("dragover");
+      if (e.dataTransfer.files.length) {
+        input.files = e.dataTransfer.files;
+        label.textContent = e.dataTransfer.files[0].name;
+      }
+    });
+  </script>
+</body>
+</html>
