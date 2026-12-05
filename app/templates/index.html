@@ -8,6 +8,13 @@
 </head>
 <body>
   <div class="container">
+    <nav class="top-nav" aria-label="Menu utama">
+      <div class="nav-pill">
+        <a href="{{ url_for('evaluasi') }}" class="nav-link {% if active_menu == 'evaluasi' %}active{% endif %}">Ringkasan Evaluasi</a>
+        <a href="{{ url_for('index') }}" class="nav-link {% if active_menu == 'prediksi' %}active{% endif %}">Prediksi Citra</a>
+      </div>
+    </nav>
+
     <header>
       <h1>Deteksi Keutuhan Sayuran</h1>
       <p>(Utuh / Tidak Utuh)</p>

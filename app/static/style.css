@@ -39,7 +39,132 @@ body {
 .container {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 28px 16px 48px;
+  padding: 24px 16px 48px;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 999px;
+  background: var(--charcoal);
+  border: 1.5px solid var(--light-blue);
+  box-shadow: 0 2px 10px rgba(27, 38, 44, 0.10);
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--light-blue);
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background: rgba(50, 130, 184, 0.28);
+  color: #FFFFFF;
+}
+
+.nav-link.active {
+  background: var(--deep-blue);
+  color: #FFFFFF;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 2px 8px rgba(27, 38, 44, 0.04);
+}
+
+.stat-highlight {
+  background: var(--highlight-bg);
+  border-color: var(--medium-blue);
+}
+
+.stat-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--deep-blue);
+  line-height: 1.2;
+}
+
+.stat-sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.eval-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 820px) {
+  .eval-charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chart-box {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  background: var(--bg);
+  text-align: center;
+}
+
+.chart-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  background: #FFFFFF;
+}
+
+.chart-box span {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--charcoal);
 }
 
 header {
