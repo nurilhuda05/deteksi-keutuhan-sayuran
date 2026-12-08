@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ringkasan Evaluasi Model — Deteksi Keutuhan Sayuran</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav" aria-label="Menu utama">
+      <div class="nav-pill">
+        <a href="{{ url_for('evaluasi') }}" class="nav-link {% if active_menu == 'evaluasi' %}active{% endif %}">Ringkasan Evaluasi</a>
+        <a href="{{ url_for('index') }}" class="nav-link {% if active_menu == 'prediksi' %}active{% endif %}">Prediksi Citra</a>
+      </div>
+    </nav>
+
+    <header>
+      <h1>Ringkasan Evaluasi Model</h1>
+    </header>
+
+    <div class="summary-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Dataset</div>
+        <div class="stat-value">{{ ringkasan.total_data }} Citra</div>
+        <div class="stat-sub">{{ ringkasan.jenis_sayur | join(', ') | title }}</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Data Latih (Training)</div>
+        <div class="stat-value">{{ ringkasan.total_train }} Citra</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Data Uji (Testing)</div>
+        <div class="stat-value">{{ ringkasan.total_test }} Citra</div>
+      </div>
+      {% if ringkasan.model_terbaik %}
+      <div class="stat-card stat-highlight">
+        <div class="stat-label">Akurasi Uji Tertinggi</div>
+        <div class="stat-value">{{ ringkasan.model_terbaik.test_acc }}</div>
+        <div class="stat-sub">{{ ringkasan.model_terbaik.model }} — {{ ringkasan.model_terbaik.fitur }}</div>
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="card">
+      <h2 class="section-title">Performa Seluruh Model</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Fitur</th>
+            <th>Kategori</th>
+            <th>Parameter Terbaik</th>
+            <th>Train Acc</th>
+            <th>5-Fold CV Acc</th>
+            <th>Test Acc</th>
+            <th>Precision</th>
+            <th>Recall</th>
+            <th>F1</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for m in ringkasan.evaluasi_models %}
+          <tr>
+            <td><strong>{{ m.model }}</strong></td>
+            <td>{{ m.fitur }}</td>
+            <td>{{ m.kategori }}</td>
+            <td><code>{{ m.best_params }}</code></td>
+            <td>{{ m.train_acc }}</td>
+            <td>{{ m.cv_acc }}</td>
+            <td><span class="tag tag-utuh">{{ m.test_acc }}</span></td>
+            <td>{{ m.test_prec }}</td>
+            <td>{{ m.test_rec }}</td>
+            <td>{{ m.test_f1 }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    {% if ringkasan.per_sayur_rows %}
+    <div class="card">
+      <h2 class="section-title">Akurasi Uji per Jenis Sayur (32 Data Uji: 8 Sampel / Sayur)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Fitur</th>
+            {% for s in ringkasan.jenis_sayur %}
+            <th>{{ s | title }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in ringkasan.per_sayur_rows %}
+          <tr>
+            <td><strong>{{ row.model }}</strong></td>
+            <td>{{ row.fitur }}</td>
+            {% for s in ringkasan.jenis_sayur %}
+            <td>{{ row.scores.get(s, '-') }}</td>
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endif %}
+
+  </div>
+</body>
+</html>

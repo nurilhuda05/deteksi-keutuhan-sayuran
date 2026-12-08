@@ -1,0 +1,121 @@
+nama_file,sayur,kelas,label,indeks_asli,split
+kentang-tidak-utuh-1,kentang,kentang tidak utuh,0,0,train
+kentang-tidak-utuh-10,kentang,kentang tidak utuh,0,1,train
+kentang-tidak-utuh-11,kentang,kentang tidak utuh,0,2,train
+kentang-tidak-utuh-12,kentang,kentang tidak utuh,0,3,test
+kentang-tidak-utuh-13,kentang,kentang tidak utuh,0,4,train
+kentang-tidak-utuh-14,kentang,kentang tidak utuh,0,5,train
+kentang-tidak-utuh-15,kentang,kentang tidak utuh,0,6,test
+kentang-tidak-utuh-2,kentang,kentang tidak utuh,0,7,train
+kentang-tidak-utuh-3,kentang,kentang tidak utuh,0,8,train
+kentang-tidak-utuh-4,kentang,kentang tidak utuh,0,9,train
+kentang-tidak-utuh-5,kentang,kentang tidak utuh,0,10,test
+kentang-tidak-utuh-6,kentang,kentang tidak utuh,0,11,train
+kentang-tidak-utuh-7,kentang,kentang tidak utuh,0,12,test
+kentang-tidak-utuh-8,kentang,kentang tidak utuh,0,13,train
+kentang-tidak-utuh-9,kentang,kentang tidak utuh,0,14,train
+kentang-utuh-1,kentang,kentang utuh,1,15,train
+kentang-utuh-10,kentang,kentang utuh,1,16,train
+kentang-utuh-11,kentang,kentang utuh,1,17,test
+kentang-utuh-12,kentang,kentang utuh,1,18,train
+kentang-utuh-13,kentang,kentang utuh,1,19,train
+kentang-utuh-14,kentang,kentang utuh,1,20,test
+kentang-utuh-15,kentang,kentang utuh,1,21,train
+kentang-utuh-2,kentang,kentang utuh,1,22,test
+kentang-utuh-3,kentang,kentang utuh,1,23,train
+kentang-utuh-4,kentang,kentang utuh,1,24,train
+kentang-utuh-5,kentang,kentang utuh,1,25,train
+kentang-utuh-6,kentang,kentang utuh,1,26,train
+kentang-utuh-7,kentang,kentang utuh,1,27,train
+kentang-utuh-8,kentang,kentang utuh,1,28,train
+kentang-utuh-9,kentang,kentang utuh,1,29,test
+timun-tidak-utuh-1,timun,timun tidak utuh,0,30,train
+timun-tidak-utuh-10,timun,timun tidak utuh,0,31,train
+timun-tidak-utuh-11,timun,timun tidak utuh,0,32,train
+timun-tidak-utuh-12,timun,timun tidak utuh,0,33,train
+timun-tidak-utuh-13,timun,timun tidak utuh,0,34,train
+timun-tidak-utuh-14,timun,timun tidak utuh,0,35,test
+timun-tidak-utuh-15,timun,timun tidak utuh,0,36,train
+timun-tidak-utuh-2,timun,timun tidak utuh,0,37,train
+timun-tidak-utuh-3,timun,timun tidak utuh,0,38,train
+timun-tidak-utuh-4,timun,timun tidak utuh,0,39,test
+timun-tidak-utuh-5,timun,timun tidak utuh,0,40,train
+timun-tidak-utuh-6,timun,timun tidak utuh,0,41,test
+timun-tidak-utuh-7,timun,timun tidak utuh,0,42,train
+timun-tidak-utuh-8,timun,timun tidak utuh,0,43,train
+timun-tidak-utuh-9,timun,timun tidak utuh,0,44,test
+timun-utuh-1,timun,timun utuh,1,45,train
+timun-utuh-10,timun,timun utuh,1,46,train
+timun-utuh-11,timun,timun utuh,1,47,train
+timun-utuh-12,timun,timun utuh,1,48,train
+timun-utuh-13,timun,timun utuh,1,49,test
+timun-utuh-14,timun,timun utuh,1,50,train
+timun-utuh-15,timun,timun utuh,1,51,test
+timun-utuh-2,timun,timun utuh,1,52,train
+timun-utuh-3,timun,timun utuh,1,53,test
+timun-utuh-4,timun,timun utuh,1,54,train
+timun-utuh-5,timun,timun utuh,1,55,train
+timun-utuh-6,timun,timun utuh,1,56,train
+timun-utuh-7,timun,timun utuh,1,57,train
+timun-utuh-8,timun,timun utuh,1,58,train
+timun-utuh-9,timun,timun utuh,1,59,test
+tomat-tidak-utuh-1,tomat,tomat tidak utuh,0,60,train
+tomat-tidak-utuh-10,tomat,tomat tidak utuh,0,61,test
+tomat-tidak-utuh-11,tomat,tomat tidak utuh,0,62,train
+tomat-tidak-utuh-12,tomat,tomat tidak utuh,0,63,test
+tomat-tidak-utuh-13,tomat,tomat tidak utuh,0,64,train
+tomat-tidak-utuh-14,tomat,tomat tidak utuh,0,65,train
+tomat-tidak-utuh-15,tomat,tomat tidak utuh,0,66,train
+tomat-tidak-utuh-2,tomat,tomat tidak utuh,0,67,train
+tomat-tidak-utuh-3,tomat,tomat tidak utuh,0,68,train
+tomat-tidak-utuh-4,tomat,tomat tidak utuh,0,69,train
+tomat-tidak-utuh-5,tomat,tomat tidak utuh,0,70,train
+tomat-tidak-utuh-6,tomat,tomat tidak utuh,0,71,test
+tomat-tidak-utuh-7,tomat,tomat tidak utuh,0,72,test
+tomat-tidak-utuh-8,tomat,tomat tidak utuh,0,73,train
+tomat-tidak-utuh-9,tomat,tomat tidak utuh,0,74,train
+tomat-utuh-1,tomat,tomat utuh,1,75,train
+tomat-utuh-10,tomat,tomat utuh,1,76,train
+tomat-utuh-11,tomat,tomat utuh,1,77,train
+tomat-utuh-12,tomat,tomat utuh,1,78,test
+tomat-utuh-13,tomat,tomat utuh,1,79,train
+tomat-utuh-14,tomat,tomat utuh,1,80,test
+tomat-utuh-15,tomat,tomat utuh,1,81,train
+tomat-utuh-2,tomat,tomat utuh,1,82,train
+tomat-utuh-3,tomat,tomat utuh,1,83,train
+tomat-utuh-4,tomat,tomat utuh,1,84,test
+tomat-utuh-5,tomat,tomat utuh,1,85,train
+tomat-utuh-6,tomat,tomat utuh,1,86,train
+tomat-utuh-7,tomat,tomat utuh,1,87,train
+tomat-utuh-8,tomat,tomat utuh,1,88,train
+tomat-utuh-9,tomat,tomat utuh,1,89,test
+wortel-tidak-utuh-1,wortel,wortel tidak utuh,0,90,train
+wortel-tidak-utuh-10,wortel,wortel tidak utuh,0,91,test
+wortel-tidak-utuh-11,wortel,wortel tidak utuh,0,92,train
+wortel-tidak-utuh-12,wortel,wortel tidak utuh,0,93,train
+wortel-tidak-utuh-13,wortel,wortel tidak utuh,0,94,test
+wortel-tidak-utuh-14,wortel,wortel tidak utuh,0,95,train
+wortel-tidak-utuh-15,wortel,wortel tidak utuh,0,96,train
+wortel-tidak-utuh-2,wortel,wortel tidak utuh,0,97,train
+wortel-tidak-utuh-3,wortel,wortel tidak utuh,0,98,train
+wortel-tidak-utuh-4,wortel,wortel tidak utuh,0,99,train
+wortel-tidak-utuh-5,wortel,wortel tidak utuh,0,100,train
+wortel-tidak-utuh-6,wortel,wortel tidak utuh,0,101,train
+wortel-tidak-utuh-7,wortel,wortel tidak utuh,0,102,test
+wortel-tidak-utuh-8,wortel,wortel tidak utuh,0,103,train
+wortel-tidak-utuh-9,wortel,wortel tidak utuh,0,104,test
+wortel-utuh-1,wortel,wortel utuh,1,105,test
+wortel-utuh-10,wortel,wortel utuh,1,106,train
+wortel-utuh-11,wortel,wortel utuh,1,107,train
+wortel-utuh-12,wortel,wortel utuh,1,108,train
+wortel-utuh-13,wortel,wortel utuh,1,109,train
+wortel-utuh-14,wortel,wortel utuh,1,110,train
+wortel-utuh-15,wortel,wortel utuh,1,111,test
+wortel-utuh-2,wortel,wortel utuh,1,112,train
+wortel-utuh-3,wortel,wortel utuh,1,113,test
+wortel-utuh-4,wortel,wortel utuh,1,114,train
+wortel-utuh-5,wortel,wortel utuh,1,115,train
+wortel-utuh-6,wortel,wortel utuh,1,116,train
+wortel-utuh-7,wortel,wortel utuh,1,117,test
+wortel-utuh-8,wortel,wortel utuh,1,118,train
+wortel-utuh-9,wortel,wortel utuh,1,119,train

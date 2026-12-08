@@ -1,0 +1,9 @@
+model,sayur,jumlah_uji,benar,salah,accuracy,precision,recall,f1
+utama,kentang,8,8,0,1.0,1.0,1.0,1.0
+utama,timun,8,6,2,0.75,1.0,0.5,0.6666666666666666
+utama,tomat,8,8,0,1.0,1.0,1.0,1.0
+utama,wortel,8,6,2,0.75,1.0,0.5,0.6666666666666666
+pembanding,kentang,8,8,0,1.0,1.0,1.0,1.0
+pembanding,timun,8,6,2,0.75,0.75,0.75,0.75
+pembanding,tomat,8,8,0,1.0,1.0,1.0,1.0
+pembanding,wortel,8,8,0,1.0,1.0,1.0,1.0
