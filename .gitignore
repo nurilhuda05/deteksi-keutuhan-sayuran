@@ -1,0 +1,13 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment / OS
+.venv/
+venv/
+.DS_Store
+Thumbs.db
